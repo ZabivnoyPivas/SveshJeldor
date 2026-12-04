@@ -1,0 +1,2817 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СвежNewЖелезнодорожный — Топ-10 ж/д вузов России и новости поступления</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f6f7f8;
+      --surface: #ffffff;
+      --emerald: #1a5b47;
+      --emerald-dark: #124233;
+      --emerald-soft: #e7f0ed;
+      --orange: #f57e25;
+      --orange-hover: #df6c17;
+      --ink: #2c3135;
+      --muted: #6e7780;
+      --border: #e5e8eb;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --shadow-soft: 0 12px 32px rgba(26, 91, 71, 0.06);
+      --shadow-card: 0 8px 24px rgba(44, 49, 53, 0.05);
+      --transition: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--ink);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ================= HEADER ================= */
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--emerald);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(26, 91, 71, 0.22);
+      transition: transform var(--transition);
+    }
+
+    .brand:hover .brand-icon {
+      transform: translateY(-1px) scale(1.03);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.08;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+      text-transform: lowercase;
+    }
+
+    .brand-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--emerald);
+      letter-spacing: -0.02em;
+      text-transform: lowercase;
+    }
+
+    .brand-title span {
+      color: var(--orange);
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .nav-link {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      text-transform: lowercase;
+      position: relative;
+      padding: 6px 0;
+      transition: color var(--transition);
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--emerald);
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      background: var(--emerald);
+      border-radius: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .icon-btn {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .icon-btn:hover {
+      background: var(--bg-page);
+      color: var(--emerald);
+    }
+
+    .icon-btn.green-circle {
+      background: var(--emerald);
+      color: #ffffff;
+    }
+
+    .icon-btn.green-circle:hover {
+      background: var(--emerald-dark);
+    }
+
+    .badge-count {
+      position: absolute;
+      bottom: -1px;
+      left: -2px;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 999px;
+      background: var(--emerald);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #ffffff;
+    }
+
+    .cta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--orange);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: lowercase;
+      padding: 11px 20px;
+      border-radius: 999px;
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 6px 16px rgba(245, 126, 37, 0.28);
+      white-space: nowrap;
+    }
+
+    .cta-pill:hover {
+      background: var(--orange-hover);
+      transform: translateY(-1px);
+    }
+
+    .cta-pill .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #ffffff;
+      display: inline-block;
+    }
+
+    .cta-pill.white-pill {
+      background: #ffffff;
+      color: var(--ink);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    }
+
+    .cta-pill.white-pill:hover {
+      background: #f2f4f3;
+    }
+
+    .cta-pill.white-pill .dot {
+      background: var(--ink);
+    }
+
+    .cta-pill.emerald-pill {
+      background: var(--emerald);
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(26, 91, 71, 0.22);
+    }
+
+    .cta-pill.emerald-pill:hover {
+      background: var(--emerald-dark);
+    }
+
+    .burger-btn {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      background: var(--bg-page);
+    }
+
+    /* ================= HERO (REFERENCE STYLE) ================= */
+    .hero-section {
+      position: relative;
+      padding: 86px 0 74px;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .hero-watermark {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -52%);
+      font-size: clamp(120px, 23vw, 310px);
+      font-weight: 800;
+      letter-spacing: -0.05em;
+      color: #ebeeef;
+      white-space: nowrap;
+      user-select: none;
+      pointer-events: none;
+      z-index: 1;
+      line-height: 0.9;
+    }
+
+    .hero-bubble {
+      position: absolute;
+      border-radius: 50%;
+      overflow: hidden;
+      box-shadow: 0 14px 36px rgba(26, 91, 71, 0.14);
+      border: 4px solid #ffffff;
+      z-index: 2;
+      background: #ffffff;
+      transition: transform 0.5s ease;
+    }
+
+    .hero-bubble:hover {
+      transform: scale(1.06);
+    }
+
+    .bubble-1 {
+      width: 112px;
+      height: 112px;
+      top: 44px;
+      left: 7%;
+    }
+
+    .bubble-2 {
+      width: 98px;
+      height: 98px;
+      bottom: 42px;
+      left: 20%;
+    }
+
+    .bubble-3 {
+      width: 132px;
+      height: 132px;
+      bottom: 30px;
+      right: 9%;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--emerald);
+      text-transform: lowercase;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-kicker-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    .hero-title {
+      font-size: clamp(30px, 4.6vw, 50px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      text-transform: lowercase;
+      margin-bottom: 18px;
+      color: var(--ink);
+    }
+
+    .hero-title span {
+      display: block;
+      color: var(--emerald);
+    }
+
+    .hero-desc {
+      max-width: 560px;
+      margin: 0 auto 28px;
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.6;
+      text-transform: lowercase;
+    }
+
+    .hero-buttons {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* ================= NEWS TICKER / BREAKING NEWS ================= */
+    .section-block {
+      padding: 24px 0 56px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 26px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      text-transform: lowercase;
+      color: var(--ink);
+    }
+
+    .section-title span {
+      color: var(--emerald);
+    }
+
+    .section-sub {
+      font-size: 14px;
+      color: var(--muted);
+      text-transform: lowercase;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 44px;
+    }
+
+    .news-card {
+      background: var(--surface);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+      cursor: pointer;
+    }
+
+    .news-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-soft);
+      border-color: rgba(26, 91, 71, 0.3);
+    }
+
+    .news-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .news-tag {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: lowercase;
+    }
+
+    .news-tag.hot {
+      background: #fff0e5;
+      color: var(--orange-hover);
+    }
+
+    .news-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .news-card p {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .news-link {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--emerald);
+      text-transform: lowercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ================= FILTER BAR ================= */
+    .filter-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .filter-pills {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: lowercase;
+      color: var(--ink);
+      background: var(--bg-page);
+      transition: all var(--transition);
+    }
+
+    .filter-btn:hover {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+    }
+
+    .filter-btn.active {
+      background: var(--emerald);
+      color: #ffffff;
+    }
+
+    .filter-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-input,
+    .sort-select {
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-page);
+      padding: 0 16px;
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--ink);
+      outline: none;
+      transition: border-color var(--transition), background var(--transition);
+    }
+
+    .search-input:focus,
+    .sort-select:focus {
+      border-color: var(--emerald);
+      background: #ffffff;
+    }
+
+    /* ================= TOP 10 UNIVERSITY CARDS ================= */
+    .vuz-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .vuz-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      position: relative;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .vuz-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-soft);
+      border-color: rgba(26, 91, 71, 0.35);
+    }
+
+    .vuz-card.featured-irgups {
+      border: 2px solid var(--emerald);
+      background: linear-gradient(180deg, #ffffff 0%, #f7fbf9 100%);
+    }
+
+    .vuz-card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .vuz-rank-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .vuz-rank {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 32px;
+      padding: 0 12px;
+      border-radius: 999px;
+      background: var(--emerald);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .vuz-card.featured-irgups .vuz-rank {
+      background: var(--orange);
+    }
+
+    .vuz-city {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: lowercase;
+      background: var(--bg-page);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .vuz-special-badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      padding: 6px 12px;
+      border-radius: 999px;
+      text-transform: lowercase;
+    }
+
+    .fav-toggle {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--bg-page);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      flex-shrink: 0;
+      transition: all var(--transition);
+    }
+
+    .fav-toggle:hover,
+    .fav-toggle.saved {
+      background: #ffece0;
+      color: var(--orange);
+    }
+
+    .vuz-title-block h3 {
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--ink);
+      margin-bottom: 6px;
+      cursor: pointer;
+      transition: color var(--transition);
+    }
+
+    .vuz-title-block h3:hover {
+      color: var(--emerald);
+    }
+
+    .vuz-full-name {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .why-best-box {
+      background: var(--bg-page);
+      border-left: 3px solid var(--emerald);
+      border-radius: 0 12px 12px 0;
+      padding: 12px 14px;
+    }
+
+    .vuz-card.featured-irgups .why-best-box {
+      background: var(--emerald-soft);
+      border-left-color: var(--orange);
+    }
+
+    .why-best-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: lowercase;
+      color: var(--emerald);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .why-best-box p {
+      font-size: 13.5px;
+      color: var(--ink);
+      line-height: 1.48;
+    }
+
+    .vuz-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .stat-box {
+      background: var(--bg-page);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: lowercase;
+      margin-bottom: 2px;
+    }
+
+    .stat-value {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .vuz-mini-contacts {
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+    }
+
+    .vuz-card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .ext-link-btn {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--emerald);
+      text-transform: lowercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--emerald-soft);
+      transition: all var(--transition);
+    }
+
+    .ext-link-btn:hover {
+      background: var(--emerald);
+      color: #ffffff;
+    }
+
+    /* ================= UNIVERSITY DETAIL VIEW ================= */
+    .detail-wrapper {
+      padding: 36px 0 64px;
+    }
+
+    .breadcrumbs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+      text-transform: lowercase;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+
+    .breadcrumbs a {
+      color: var(--emerald);
+      font-weight: 600;
+    }
+
+    .detail-hero-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .detail-hero-card::after {
+      content: attr(data-short);
+      position: absolute;
+      right: 24px;
+      bottom: -20px;
+      font-size: 110px;
+      font-weight: 800;
+      color: rgba(26, 91, 71, 0.045);
+      pointer-events: none;
+      line-height: 1;
+    }
+
+    .detail-header-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .detail-title {
+      font-size: clamp(26px, 3.6vw, 38px);
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--ink);
+      margin: 10px 0 8px;
+    }
+
+    .detail-subtitle {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 780px;
+    }
+
+    .detail-cta-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 22px;
+    }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .detail-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .detail-card h2 {
+      font-size: 20px;
+      font-weight: 800;
+      text-transform: lowercase;
+      color: var(--emerald);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .reason-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .reason-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14.5px;
+      line-height: 1.55;
+      background: var(--bg-page);
+      padding: 13px 15px;
+      border-radius: 12px;
+    }
+
+    .reason-bullet {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--emerald);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .score-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .score-pill-card {
+      background: var(--bg-page);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .score-pill-card strong {
+      display: block;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--emerald);
+      margin-top: 4px;
+    }
+
+    .programs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+
+    .programs-table th {
+      text-align: left;
+      font-size: 12px;
+      text-transform: lowercase;
+      color: var(--muted);
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .programs-table td {
+      padding: 12px 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-sidebar-card {
+      background: var(--emerald);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      position: sticky;
+      top: 96px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .contact-sidebar-card h2 {
+      font-size: 20px;
+      font-weight: 800;
+      text-transform: lowercase;
+      margin-bottom: 18px;
+    }
+
+    .contact-item {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .contact-item:last-of-type {
+      border-bottom: none;
+    }
+
+    .contact-label {
+      font-size: 11.5px;
+      text-transform: lowercase;
+      color: rgba(255, 255, 255, 0.72);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .contact-val {
+      font-size: 15px;
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    .contact-val a {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .detail-pager {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .pager-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 12px 20px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-transform: lowercase;
+      color: var(--ink);
+      transition: all var(--transition);
+    }
+
+    .pager-btn:hover {
+      border-color: var(--emerald);
+      color: var(--emerald);
+    }
+
+    /* ================= CALCULATOR / SCORES VIEW ================= */
+    .calc-box {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-card);
+      margin-bottom: 28px;
+    }
+
+    .calc-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .calc-field label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: lowercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .calc-field input {
+      width: 100%;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-page);
+      padding: 0 14px;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .calc-total-display {
+      background: var(--emerald-soft);
+      border-radius: 14px;
+      padding: 10px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .calc-total-display span {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--emerald);
+      text-transform: lowercase;
+    }
+
+    .calc-total-display strong {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--emerald-dark);
+    }
+
+    .table-wrap {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      overflow-x: auto;
+      box-shadow: var(--shadow-card);
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 780px;
+    }
+
+    .comparison-table th {
+      background: var(--bg-page);
+      padding: 15px 18px;
+      text-align: left;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: lowercase;
+      color: var(--muted);
+    }
+
+    .comparison-table td {
+      padding: 16px 18px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .chance-pill {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: lowercase;
+    }
+
+    .chance-high {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+    }
+
+    .chance-mid {
+      background: #fff3e5;
+      color: var(--orange-hover);
+    }
+
+    .chance-low {
+      background: #f1f3f5;
+      color: var(--muted);
+    }
+
+    /* ================= CONTACTS DIRECTORY ================= */
+    .contacts-dir-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .dir-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* ================= 404 PAGE (EXACT REFERENCE TRIBUTE) ================= */
+    .error-404-section {
+      position: relative;
+      padding: 110px 24px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    /* ================= FOOTER (EXACT REFERENCE DESIGN) ================= */
+    .site-footer-wrap {
+      margin-top: auto;
+      padding: 24px 24px 0;
+    }
+
+    .site-footer {
+      max-width: 1240px;
+      margin: 0 auto;
+      background: var(--emerald);
+      color: #ffffff;
+      border-radius: 26px 26px 0 0;
+      padding: 46px 46px 38px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .footer-watermark {
+      position: absolute;
+      left: 18%;
+      bottom: -45px;
+      width: 420px;
+      height: 360px;
+      opacity: 0.06;
+      pointer-events: none;
+    }
+
+    .footer-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.25fr 1.15fr 0.9fr;
+      gap: 36px;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 26px;
+    }
+
+    .footer-slogan {
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.25;
+      text-transform: lowercase;
+      max-width: 320px;
+    }
+
+    .footer-middle {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .footer-office-label {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.72);
+      text-transform: lowercase;
+      margin-bottom: 4px;
+    }
+
+    .footer-office-val {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.35;
+      text-transform: lowercase;
+    }
+
+    .footer-hours {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.65);
+      margin-top: 8px;
+      text-transform: lowercase;
+    }
+
+    .footer-links-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 24px;
+    }
+
+    .footer-links-cols a {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.86);
+      text-transform: lowercase;
+      transition: color var(--transition);
+    }
+
+    .footer-links-cols a:hover {
+      color: var(--orange);
+    }
+
+    .footer-right {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .footer-phone {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .footer-email {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .footer-copy {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.55);
+      text-transform: lowercase;
+    }
+
+    /* ================= MODAL ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 34, 30, 0.56);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      max-width: 560px;
+      width: 100%;
+      padding: 30px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+      animation: popIn 0.25s ease;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--bg-page);
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    .modal-card h3 {
+      font-size: 22px;
+      font-weight: 800;
+      text-transform: lowercase;
+      color: var(--emerald);
+      margin-bottom: 10px;
+    }
+
+    .modal-form-group {
+      margin-bottom: 14px;
+    }
+
+    .modal-form-group label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: lowercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .modal-form-group select,
+    .modal-form-group input {
+      width: 100%;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-page);
+      padding: 0 14px;
+      font-family: inherit;
+      font-size: 14px;
+    }
+
+    .modal-result {
+      margin-top: 16px;
+      background: var(--emerald-soft);
+      border-radius: 14px;
+      padding: 16px;
+      display: none;
+    }
+
+    /* ================= MOBILE NAV DRAWER ================= */
+    .mobile-drawer {
+      display: none;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px 22px;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1024px) {
+      .main-nav { display: none; }
+      .burger-btn { display: inline-flex; }
+      .news-grid { grid-template-columns: 1fr; }
+      .vuz-grid { grid-template-columns: 1fr; }
+      .detail-grid { grid-template-columns: 1fr; }
+      .contacts-dir-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-right { text-align: left; align-items: flex-start; gap: 16px; }
+      .calc-row { grid-template-columns: repeat(2, 1fr); }
+      .bubble-1 { width: 82px; height: 82px; left: 3%; top: 22px; }
+      .bubble-2 { display: none; }
+      .bubble-3 { width: 92px; height: 92px; right: 3%; bottom: 18px; }
+    }
+
+    @media (max-width: 600px) {
+      .header-inner { height: 68px; }
+      .cta-pill.header-cta { display: none; }
+      .site-footer { padding: 32px 22px; }
+      .site-footer-wrap { padding: 16px 12px 0; }
+      .vuz-stats { grid-template-columns: 1fr; }
+      .score-grid { grid-template-columns: 1fr; }
+      .calc-row { grid-template-columns: 1fr; }
+      .hero-section { padding: 62px 0 48px; }
+      .detail-hero-card { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="На главную">
+        <div class="brand-icon">
+          <!-- Уникальная эмблема: Вагончик на рельсах -->
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Рельсы и шпалы -->
+            <path d="M5 31L11 23M31 31L25 23" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M8 29.5H28M10 26.5H26" stroke="#F57E25" stroke-width="2" stroke-linecap="round"/>
+            <!-- Вагончик -->
+            <rect x="8.5" y="6" width="19" height="17" rx="4.5" stroke="currentColor" stroke-width="2.2" fill="rgba(255,255,255,0.12)"/>
+            <!-- Токоприемник / крыша -->
+            <path d="M13 6L15 3.5H21L23 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Окна -->
+            <rect x="11.5" y="9.5" width="5.2" height="5.5" rx="1.2" fill="currentColor"/>
+            <rect x="19.3" y="9.5" width="5.2" height="5.5" rx="1.2" fill="currentColor"/>
+            <!-- Фары и сцепка -->
+            <circle cx="12.5" cy="19" r="1.4" fill="#F57E25"/>
+            <circle cx="23.5" cy="19" r="1.4" fill="#F57E25"/>
+            <line x1="16" y1="19" x2="20" y2="19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-sub">портал новостей ж/д образования</span>
+          <span class="brand-title">свеж<span>new</span>железнодорожный</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="desktopNav">
+        <a href="#home" class="nav-link" data-route="home">главная</a>
+        <a href="#top10" class="nav-link" data-route="top10">топ-10 вузов</a>
+        <a href="#vuz/irgups" class="nav-link" data-route="irgups">иргупс</a>
+        <a href="#scores" class="nav-link" data-route="scores">баллы егэ</a>
+        <a href="#contacts" class="nav-link" data-route="contacts">контакты вузов</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="favBtn" title="Избранные вузы">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge-count" id="favCount">0</span>
+        </button>
+
+        <a href="#scores" class="icon-btn green-circle" title="Калькулятор баллов ЕГЭ">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </a>
+
+        <button class="cta-pill header-cta" id="openAdvisorBtn">
+          подобрать вуз <span class="dot"></span>
+        </button>
+
+        <button class="burger-btn" id="burgerBtn" aria-label="Открыть меню">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#home" class="nav-link">главная</a>
+      <a href="#top10" class="nav-link">топ-10 вузов</a>
+      <a href="#vuz/irgups" class="nav-link">иргупс — фокус выпуска</a>
+      <a href="#scores" class="nav-link">баллы егэ и калькулятор</a>
+      <a href="#contacts" class="nav-link">контакты приёмных комиссий</a>
+      <button class="cta-pill" id="mobileAdvisorBtn" style="width: fit-content; margin-top: 6px;">
+        подобрать вуз <span class="dot"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= DYNAMIC MAIN CONTENT ================= -->
+  <main id="appRoot"></main>
+
+  <!-- ================= FOOTER (REFERENCE STYLE) ================= -->
+  <div class="site-footer-wrap">
+    <footer class="site-footer">
+      <!-- Большой водяной знак: вагончик с рельсами -->
+      <svg class="footer-watermark" viewBox="0 0 140 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M16 112L38 82M124 112L102 82" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+        <path d="M24 104H116M33 92H107" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+        <rect x="30" y="14" width="80" height="66" rx="14" stroke="#FFFFFF" stroke-width="5"/>
+        <path d="M46 14L54 5H86L94 14" stroke="#FFFFFF" stroke-width="4"/>
+        <rect x="42" y="28" width="22" height="22" rx="4" stroke="#FFFFFF" stroke-width="4"/>
+        <rect x="76" y="28" width="22" height="22" rx="4" stroke="#FFFFFF" stroke-width="4"/>
+        <circle cx="46" cy="66" r="5" stroke="#FFFFFF" stroke-width="4"/>
+        <circle cx="94" cy="66" r="5" stroke="#FFFFFF" stroke-width="4"/>
+      </svg>
+
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <div class="brand-icon" style="background: #ffffff; color: #1a5b47;">
+              <svg width="28" height="28" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 31L11 23M31 31L25 23" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M8 29.5H28M10 26.5H26" stroke="#F57E25" stroke-width="2" stroke-linecap="round"/>
+                <rect x="8.5" y="6" width="19" height="17" rx="4.5" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M13 6L15 3.5H21L23 6" stroke="currentColor" stroke-width="1.8"/>
+                <rect x="11.5" y="9.5" width="5.2" height="5.5" rx="1.2" fill="currentColor"/>
+                <rect x="19.3" y="9.5" width="5.2" height="5.5" rx="1.2" fill="currentColor"/>
+                <circle cx="12.5" cy="19" r="1.4" fill="#F57E25"/>
+                <circle cx="23.5" cy="19" r="1.4" fill="#F57E25"/>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-sub" style="color: rgba(255,255,255,0.75);">портал новостей ж/д образования</span>
+              <span class="brand-title" style="color: #ffffff;">свеж<span style="color: #f57e25;">new</span>железнодорожный</span>
+            </div>
+          </a>
+
+          <p class="footer-slogan">
+            свежnewжд — точность и перспектива в каждом маршруте
+          </p>
+
+          <div>
+            <a href="#top10" class="cta-pill white-pill">
+              смотреть топ-10 вузов <span class="dot"></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-middle">
+          <div>
+            <div class="footer-office-label">редакция спецпроекта:</div>
+            <div class="footer-office-val">
+              г. иркутск — москва, информационный центр<br />
+              рейтинг вузов росжелдора и транспортного машиностроения
+            </div>
+            <div class="footer-hours">
+              пн–пт: с 9:00 до 18:00, сб: с 10:00 до 15:00, вс: выходной
+            </div>
+          </div>
+
+          <div class="footer-links-cols">
+            <a href="#home">главная и новости</a>
+            <a href="#top10">топ-10 вузов</a>
+            <a href="#vuz/irgups">иргупс (иркутск)</a>
+            <a href="#vuz/rut-miit">рут миит (москва)</a>
+            <a href="#vuz/pgups">пгупс (петербург)</a>
+            <a href="#scores">баллы егэ 2026</a>
+            <a href="#contacts">контакты всех вузов</a>
+            <a href="#404">тест страницы 404</a>
+          </div>
+        </div>
+
+        <div class="footer-right">
+          <div>
+            <a href="tel:+73952638340" class="footer-phone">+7 (3952) 638-340</a>
+            <span class="footer-email">news@svezhnewzd.ru</span>
+          </div>
+          <div class="footer-copy">
+            © 2026 свежnewжелезнодорожный.<br />
+            данные сверены с сайтами приёмных комиссий.
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ================= MODAL: ПОДБОР ВУЗА / ВОПРОС ================= -->
+  <div class="modal-backdrop" id="advisorModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeAdvisorBtn" aria-label="Закрыть">&times;</button>
+      <h3>быстрый подбор ж/д вуза</h3>
+      <p style="font-size: 13.5px; color: var(--muted); margin-bottom: 18px;">
+        укажите примерную сумму баллов егэ и желаемый регион — мы подскажем идеальный университет из топ-10.
+      </p>
+
+      <div class="modal-form-group">
+        <label for="advScore">сумма ваших баллов егэ (за 3 предмета)</label>
+        <input type="number" id="advScore" min="100" max="310" value="175" />
+      </div>
+
+      <div class="modal-form-group">
+        <label for="advRegion">предпочтительный регион</label>
+        <select id="advRegion">
+          <option value="all">любой регион россии</option>
+          <option value="siberia">сибирь и байкал (иргупс, сгупс, омгупс)</option>
+          <option value="capitals">москва и санкт-петербург (рут, пгупс)</option>
+          <option value="east">дальний восток (двгупс)</option>
+          <option value="europe">урал, юг, поволжье, центр (ургупс, ргупс, привгупс, бгту)</option>
+        </select>
+      </div>
+
+      <button class="cta-pill emerald-pill" id="runAdvisorBtn" style="width: 100%; justify-content: center;">
+        показать подходящий вуз <span class="dot"></span>
+      </button>
+
+      <div class="modal-result" id="advisorResult"></div>
+    </div>
+  </div>
+
+  <!-- ================= JAVASCRIPT: DATA + SPA ROUTING ================= -->
+  <script>
+    // Полная проверенная база данных Топ-10 железнодорожных вузов
+    const UNIVERSITIES = [
+      {
+        id: 'rut-miit',
+        rank: 1,
+        short: 'РУТ (МИИТ)',
+        name: 'Российский университет транспорта (РУТ МИИТ)',
+        city: 'Москва',
+        regionGroup: 'capitals',
+        badge: 'флагман отрасли',
+        founded: 1896,
+        avgScoreNum: 200,
+        scoreRange: '165 – 257',
+        budgetPlaces: '2 383+',
+        tuition: 'от 185 100 ₽/год',
+        website: 'https://rut-miit.ru',
+        admissionsUrl: 'https://rut-miit.ru/admissions',
+        address: '127994, г. Москва, ул. Новосущевская, д. 22, стр. 2 (ГУК-3)',
+        phone: '+7 (495) 260-23-32',
+        email: 'pk@rut-miit.ru',
+        hours: 'Пн–Пт 09:00–17:00',
+        whyBest: 'Крупнейший транспортный университет страны и главный научно-образовательный центр отрасли. На базе вуза открыта Передовая инженерная школа «Академия ВСМ», готовящая кадры для высокоскоростной магистрали Москва — Санкт-Петербург.',
+        whyApply: [
+          'Собственная Передовая инженерная школа «Академия ВСМ» с уникальными программами инжиниринга высокоскоростного подвижного состава.',
+          'Огромный выбор направлений — более 170 образовательных программ, включая квантовые вычисления, логистику, право и классический ж/д транспорт.',
+          'Военный учебный центр при университете, современные общежития и масштабный кампус в центре Москвы.',
+          'Прямое партнёрство с ОАО «РЖД», Минтрансом РФ и Московским метрополитеном с оплачиваемыми практиками.',
+          'Дополнительные баллы к ЕГЭ за медаль (+10) и портфолио (до +10 баллов).'
+        ],
+        egeMin: [
+          { subject: 'Русский язык', min: '36–40' },
+          { subject: 'Математика (профиль)', min: '27–39' },
+          { subject: 'Физика / ИКТ (на выбор)', min: '36 / 40' }
+        ],
+        programs: [
+          { code: '23.05.04', title: 'Эксплуатация железных дорог (специалитет)', score: '185–210', seats: '140+' },
+          { code: '23.05.03', title: 'Подвижной состав железных дорог / ВСМ', score: '175–205', seats: '160+' },
+          { code: '09.03.01', title: 'Информатика и вычислительная техника', score: '240–257', seats: '120+' },
+          { code: '23.05.06', title: 'Строительство железных дорог и тоннелей', score: '170–198', seats: '110+' }
+        ]
+      },
+      {
+        id: 'pgups',
+        rank: 2,
+        short: 'ПГУПС',
+        name: 'Петербургский государственный университет путей сообщения Императора Александра I',
+        city: 'Санкт-Петербург',
+        regionGroup: 'capitals',
+        badge: 'рейтинг Forbes • основан в 1809',
+        founded: 1809,
+        avgScoreNum: 203,
+        scoreRange: '162 – 230+',
+        budgetPlaces: '1 600',
+        tuition: 'от 222 600 ₽/год',
+        website: 'https://www.pgups.ru',
+        admissionsUrl: 'https://priem.pgups.ru',
+        address: '190031, г. Санкт-Петербург, Московский пр., д. 9',
+        phone: '+7 (812) 457-82-42 / 8 (800) 302-06-60',
+        email: 'priem@pgups.ru',
+        hours: 'Пн–Пт 09:00–17:30, Сб 09:00–16:30',
+        whyBest: 'Первый инженерный транспортный вуз России (основан в 1809 г.). Стабильно входит в Топ-50 лучших университетов страны по версии Forbes (1-е место среди транспортных вузов РФ) и в десятку лучших вузов Петербурга.',
+        whyApply: [
+          'Передовая инженерная школа «ИСКРА», создающая интеллектуальные системы управления и безопасности движения поездов.',
+          'Легендарная школа мостостроения, тоннелей и высотных конструкций в историческом центре Санкт-Петербурга.',
+          'Сотрудничество с 481 предприятием-работодателем и возможность получения двойного диплома с зарубежными партнёрами.',
+          'Медиана проходного балла на бюджет (~203 балла) гарантирует сильное студенческое окружение и качественный нетворкинг.',
+          'Собственный Дворец физической культуры, развитый кампус и общежития.'
+        ],
+        egeMin: [
+          { subject: 'Русский язык', min: '36' },
+          { subject: 'Математика (профиль)', min: '27' },
+          { subject: 'Физика / Химия / ИКТ', min: '36 / 36 / 40' }
+        ],
+        programs: [
+          { code: '23.05.03', title: 'Подвижной состав железных дорог', score: '162–188', seats: '130' },
+          { code: '23.05.04', title: 'Эксплуатация железных дорог', score: '195–218', seats: '125' },
+          { code: '23.05.06', title: 'Строительство железных дорог, мостов и тоннелей', score: '185–212', seats: '115' },
+          { code: '09.03.01', title: 'Информатика и вычислительная техника', score: '220–235', seats: '60' }
+        ]
+      },
+      {
+        id: 'irgups',
+        rank: 3,
+        short: 'ИрГУПС',
+        name: 'Иркутский государственный университет путей сообщения',
+        city: 'Иркутск',
+        regionGroup: 'siberia',
+        badge: 'выбор редакции ★ лидер восточного полигона',
+        founded: 1975,
+        featured: true,
+        avgScoreNum: 160,
+        scoreRange: '135 – 195',
+        budgetPlaces: '700',
+        tuition: 'от 116 080 ₽/год',
+        website: 'https://www.irgups.ru',
+        admissionsUrl: 'https://www.irgups.ru/abiturientam',
+        address: '664074, Иркутская область, г. Иркутск, ул. Чернышевского, д. 15 (ауд. А-101)',
+        phone: '+7 (3952) 638-340 / +7 (3952) 638-383',
+        email: 'pk@irgups.ru / mail@irgups.ru',
+        hours: 'Пн–Чт 08:00–16:45, Пт 08:00–15:30',
+        whyBest: 'Главный транспортный вуз Восточной Сибири и кадровый центр Восточного полигона РЖД (БАМ и Транссиб). В условиях рекордного разворота грузопотоков на Восток выпускники ИрГУПС имеют один из самых быстрых карьерных стартов в отрасли.',
+        whyApply: [
+          'Высокий процент целевого обучения от ОАО «РЖД» — студенты получают корпоративную стипендию в дополнение к академической и 100% гарантию трудоустройства.',
+          'Уникальная специализация по строительству и эксплуатации путей, мостов и тоннелей в суровом сибирском климате и вечной мерзлоте.',
+          'Мощные IT-направления: «Информационная безопасность автоматизированных систем» (10.05.03), «Программная инженерия», мехатроника и робототехника.',
+          'Единый благоустроенный студгородок в Иркутске, общежития, спортивный комплекс, свой пансионат отдыха «Аршан» в предгорьях Саян и час езды до Байкала.',
+          'Реалистичные баллы ЕГЭ и сотни бюджетных мест на ключевых ж/д специальностях: на бюджет реально поступить со средним баллом 53+ за предмет.'
+        ],
+        egeMin: [
+          { subject: 'Русский язык', min: '36 (40 на IT)' },
+          { subject: 'Математика (профиль)', min: '27' },
+          { subject: 'Физика / Химия / ИКТ', min: '36 / 36 / 40' }
+        ],
+        programs: [
+          { code: '23.05.05', title: 'Системы обеспечения движения поездов', score: '145–175', seats: '135' },
+          { code: '23.05.06', title: 'Строительство железных дорог, мостов и тоннелей', score: '140–170', seats: '130' },
+          { code: '23.05.04', title: 'Эксплуатация железных дорог', score: '155–185', seats: '90' },
+          { code: '23.05.03', title: 'Подвижной состав железных дорог', score: '135–165', seats: '80' }
+        ]
+      },
+      {
+        id: 'sgups',
+        rank: 4,
+        short: 'СГУПС',
+        name: 'Сибирский государственный университет путей сообщения',
+        city: 'Новосибирск',
+        regionGroup: 'siberia',
+        badge: 'лучший транспортный вуз западной сибири',
+        founded: 1932,
+        avgScoreNum: 180,
+        scoreRange: '147 – 205',
+        budgetPlaces: '770',
+        tuition: 'от 171 470 ₽/год',
+        website: 'https://www.stu.ru',
+        admissionsUrl: 'https://www.stu.ru/abiturient/',
+        address: '630049, г. Новосибирск, ул. Дуси Ковальчук, д. 191',
+        phone: '+7 (383) 328-05-85 / +7 (383) 328-04-70',
+        email: 'pk@sgups.stu.ru',
+        hours: 'Пн–Пт 09:00–17:00, Сб 09:00–14:00',
+        whyBest: 'Легендарный НИИЖТ–СГУПС в Новосибирске — входит в Топ-15 вузов России по направлению «Техника и технологии наземного транспорта» и славится лучшей за Уралом школой мостостроения и транспортной логистики.',
+        whyApply: [
+          'Высокая доля очного обучения (79% студентов) — насыщенная студенческая жизнь, наука и практика.',
+          'Сильные специализированные факультеты: «Мосты и тоннели», «Управление процессами перевозок» и «Бизнес-информатика».',
+          'Две стипендии целевикам РЖД, дополнительная рабочая профессия во время учёбы и оплачиваемая практика.',
+          'Удобный кампус в Новосибирске (рядом метро «Заельцовская»), собственное общежитие и мощная спортивная база.'
+        ],
+        egeMin: [
+          { subject: 'Русский язык', min: '36' },
+          { subject: 'Математика (профиль)', min: '27' },
+          { subject: 'Физика / ИКТ', min: '36 / 40' }
+        ],
+        programs: [
+          { code: '23.05.04', title: 'Эксплуатация железных дорог (общий конкурс / целевое)', score: '192 (цел. 125)', seats: '83+' },
+          { code: '23.05.06', title: 'Строительство железных дорог, мостов и тоннелей', score: '165–188', seats: '140' },
+          { code: '08.03.01', title: 'Промышленное и гражданское строительство', score: '175–198', seats: '75' },
+          { code: '23.03.01', title: 'Технология транспортных процессов', score: '168–190', seats: '55' }
+        ]
+      },
+      {
+        id: 'dvgups',
+        rank: 5,
+        short: 'ДВГУПС',
+        name: 'Дальневосточный государственный университет путей сообщения',
+        city: 'Хабаровск',
+        regionGroup: 'east',
+        badge: 'топ-50 вузов рф по версии hh.ru',
+        founded: 1937,
+        avgScoreNum: 185,
+        scoreRange: '145 – 215',
+        budgetPlaces: '930',
+        tuition: 'от 207 500 ₽/год',
+        website: 'https://dvgups.ru',
+        admissionsUrl: 'https://abiturient.dvgups.ru',
+        address: '680021, Хабаровский край, г. Хабаровск, ул. Серышева, д. 47',
+        phone: '+7 (4212) 40-73-91 / +7 (984) 280-26-65',
+        email: 'prikom@festu.khv.ru',
+        hours: 'Пн–Пт 09:00–17:00',
+        whyBest: 'Входит в Топ-50 лучших вузов России по версии HeadHunter (hh.ru). Главная кузница кадров для Дальневосточной железной дороги, БАМа (филиал в Тынде) и логистических коридоров в страны АТР.',
+        whyApply: [
+          'Высокий средний балл поступивших на бюджет (61,8 за предмет) — один из самых сильных региональных технических вузов.',
+          'Фокус на международную логистику, портовые перегрузочные комплексы и цифровое управление поездами.',
+          'Филиалы в ключевых точках региона (Тында, Уссурийск, Свободный, Южно-Сахалинск) и гарантированный спрос от работодателей.',
+          'Иногородним предоставляется общежитие; развитая научная и проектная деятельность.'
+        ],
+        egeMin: [
+          { subject: 'Русский язык', min: '36' },
+          { subject: 'Математика (профиль)', min: '27' },
+          { subject: 'Физика / Химия / ИКТ', min: '36 / 36 / 40' }
+        ],
+        programs: [
+          { code: '23.05.04', title: 'Эксплуатация железных дорог', score: '165–201', seats: '66' },
+          { code: '23.05.03', title: 'Подвижной состав железных дорог', score: '155–195', seats: '85' },
+          { code: '23.05.06', title: 'Строительство железных дорог и мостов', score: '160–191', seats: '90' },
+          { code: '09.03.01', title: 'Информатика и вычислительная техника', score: '185–215', seats: '50' }
+        ]
+      },
+      {
+        id: 'rgups',
+        rank: 6,
+        short: 'РГУПС',
+        name: 'Ростовский государственный университет путей сообщения',
+        city: 'Ростов-на-Дону',
+        regionGroup: 'europe',
+        badge: 'топ-10 по наземному транспорту • лидер юга',
+        founded: 1929,
+        avgScoreNum: 182,
+        scoreRange: '155 – 216',
+        budgetPlaces: '820',
+        tuition: 'от 164 773 ₽/год',
+        website: 'https://www.rgups.ru',
+        admissionsUrl: 'https://www.rgups.ru/abitur/',
+        address: '344038, г. Ростов-на-Дону, пл. Ростовского Стрелкового Полка Народного Ополчения, д. 2',
+        phone: '+7 (863) 272-64-88 / 8 (800) 707-19-29',
+        email: 'prkom@rgups.ru',
+        hours: 'Пн–Пт 09:00–17:00',
+        whyBest: 'Входит в Топ-10 национального предметного рейтинга в категории «Техника и технологии наземного транспорта». Ведущий транспортный университет Юга России и Северо-Кавказской железной дороги.',
+        whyApply: [
+          'Военный учебный центр при вузе и 4 комфортных общежития для иногородних студентов.',
+          'Сильный факультет «Информационные технологии управления» (включая системное программирование и ИИ).',
+          'Филиалы в курортной зоне (Минеральные Воды, Туапсе) и широкая база практик в южных пассажирских комплексах.',
+          'Высокий процент трудоустройства — выпускников ждут в подразделениях РЖД и транспортного машиностроения.'
+        ],
+        egeMin: [
+          { subject: 'Русский язык', min: '36' },
+          { subject: 'Математика (профиль)', min: '27' },
+          { subject: 'Физика / ИКТ', min: '36 / 40' }
+        ],
+        programs: [
+          { code: '23.05.04', title: 'Эксплуатация железных дорог', score: '206', seats: '75' },
+          { code: '23.05.05', title: 'Системы обеспечения движения поездов', score: '194', seats: '80' },
+          { code: '23.05.03', title: 'Подвижной состав железных дорог', score: '174', seats: '70' },
+          { code: '09.03.02', title: 'Информационные системы и технологии', score: '207', seats: '40' }
+        ]
+      },
+      {
+        id: 'urgups',
+        rank: 7,
+        short: 'УрГУПС',
+        name: 'Уральский государственный университет путей сообщения',
+        city: 'Екатеринбург',
+        regionGroup: 'europe',
+        badge: 'единственный транспортный вуз урала',
+        founded: 1956,
+        avgScoreNum: 158,
+        scoreRange: '130 – 185',
+        budgetPlaces: '560',
+        tuition: 'от 151 022 ₽/год',
+        website: 'https://www.usurt.ru',
+        admissionsUrl: 'https://www.usurt.ru/abitur',
+        address: '620034, Свердловская область, г. Екатеринбург, ул. Колмогорова, д. 66 (ауд. Б2-82)',
+        phone: '+7 (343) 221-24-44 / 8 (800) 250-42-88',
+        email: 'abitur@usurt.ru',
+        hours: 'Пн–Пт 09:00–17:00',
+        whyBest: 'Главный поставщик инженеров для Свердловской железной дороги и крупнейшего машиностроительного кластера Урала, включая завод «Уральские локомотивы» (производитель электропоездов «Ласточка» и «Финист»).',
+        whyApply: [
+          'Перспективные направления по высокоскоростному наземному транспорту, мехатронике и робототехнике.',
+          'Лидирующие позиции в рейтингах Екатеринбурга по проценту трудоустройства выпускников по специальности.',
+          'Одни из самых доступных цен на платное обучение в регионе и щедрые дополнительные баллы к ЕГЭ (за ГТО +5, волонтёрство +4, портфолио до +10).',
+          'Живописный кампус в парковой зоне на берегу Верх-Исетского пруда.'
+        ],
+        egeMin: [
+          { subject: 'Русский язык', min: '36' },
+          { subject: 'Математика (профиль)', min: '27' },
+          { code: 'subject', subject: 'Физика / ИКТ', min: '36 / 40' }
+        ],
+        programs: [
+          { code: '23.05.04', title: 'Эксплуатация железных дорог', score: '135–168', seats: '70' },
+          { code: '23.05.03', title: 'Подвижной состав (вкл. высокоскоростной)', score: '140–172', seats: '65' },
+          { code: '15.03.06', title: 'Мехатроника и робототехника', score: '155–182', seats: '35' },
+          { code: '10.03.01', title: 'Информационная безопасность', score: '165–190', seats: '30' }
+        ]
+      },
+      {
+        id: 'privgups',
+        rank: 8,
+        short: 'ПривГУПС (СамГУПС)',
+        name: 'Приволжский государственный университет путей сообщения',
+        city: 'Самара',
+        regionGroup: 'europe',
+        badge: 'главный ж/д вуз поволжья',
+        founded: 1973,
+        avgScoreNum: 170,
+        scoreRange: '148 – 203',
+        budgetPlaces: '785+',
+        tuition: 'от 140 000 ₽/год',
+        website: 'https://www.samgups.ru',
+        admissionsUrl: 'https://www.samgups.ru/education/abiturientam/',
+        address: '443066, Самарская область, г. Самара, ул. Свободы, д. 2В',
+        phone: '8 (800) 775-23-25 / +7 (846) 200-21-75',
+        email: 'prkom@samgups.ru',
+        hours: 'Пн–Чт 09:00–17:00, Пт 09:00–15:00',
+        whyBest: 'Крупнейший транспортный научно-образовательный комплекс Поволжья с филиалами в Нижнем Новгороде, Оренбурге и ещё 8 городах. Победитель конкурса «Лидеры транспортного образования» на базе РУТ (МИИТ).',
+        whyApply: [
+          'Мощная социальная поддержка: общежития, бесплатный бассейн для студентов, яркие стройотряды проводников.',
+          'Активные международные образовательные проекты с техническими вузами Китая.',
+          'Огромный выбор специализаций на очном и заочном обучении с доступной стоимостью контракта.',
+          'Единая бесплатная горячая линия приёмной комиссии по всей России.'
+        ],
+        egeMin: [
+          { subject: 'Русский язык', min: '36' },
+          { subject: 'Математика (профиль)', min: '27–36' },
+          { subject: 'Физика / Химия / ИКТ', min: '36 / 36 / 40' }
+        ],
+        programs: [
+          { code: '23.05.05', title: 'Системы обеспечения движения поездов', score: '165–203', seats: '145' },
+          { code: '23.05.03', title: 'Подвижной состав железных дорог', score: '150–192', seats: '110' },
+          { code: '23.05.04', title: 'Эксплуатация железных дорог', score: '160–195', seats: '95' },
+          { code: '23.05.06', title: 'Строительство железных дорог и мостов', score: '155–185', seats: '100' }
+        ]
+      },
+      {
+        id: 'omgups',
+        rank: 9,
+        short: 'ОмГУПС',
+        name: 'Омский государственный университет путей сообщения',
+        city: 'Омск',
+        regionGroup: 'siberia',
+        badge: 'лидер в энергетике и автоматике',
+        founded: 1900,
+        avgScoreNum: 162,
+        scoreRange: '132 – 214',
+        budgetPlaces: '1 092',
+        tuition: 'от 126 622 ₽/год',
+        website: 'https://www.omgups.ru',
+        admissionsUrl: 'https://www.omgups.ru/entrant/',
+        address: '644046, Омская область, г. Омск, пр. Карла Маркса, д. 35 (приёмная: ул. Потанина, д. 7)',
+        phone: '+7 (3812) 31-06-22 / +7 (3812) 53-02-62',
+        email: 'pkomgups@mail.ru / omgups@omgups.ru',
+        hours: 'Пн–Пт 09:00–17:00',
+        whyBest: 'Один из старейших инженерных вузов Сибири (история с 1900 года), известный сильной научной школой электрификации железных дорог, теплоэнергетики и киберфизических систем на транспорте.',
+        whyApply: [
+          'Свыше 1 000 бюджетных мест в головном вузе и филиалах — отличные шансы поступить на бесплатное обучение.',
+          'Сильный IT-кластер: на «Информационные системы и технологии» и «Информационную безопасность» проходной балл достигает 200+.',
+          'Главный учебный корпус — памятник архитектуры в самом центре Омска на проспекте Карла Маркса.',
+          'Дополнительные +10 баллов к ЕГЭ за красный аттестат и спортивные достижения.'
+        ],
+        egeMin: [
+          { subject: 'Русский язык', min: '36' },
+          { subject: 'Математика (профиль)', min: '27' },
+          { subject: 'Физика / ИКТ', min: '36 / 40' }
+        ],
+        programs: [
+          { code: '23.05.05', title: 'Системы обеспечения движения поездов', score: '140–175', seats: '120' },
+          { code: '13.03.02', title: 'Электроэнергетика и электротехника', score: '150–185', seats: '90' },
+          { code: '09.03.02', title: 'Информационные системы и технологии', score: '190–214', seats: '45' },
+          { code: '23.05.03', title: 'Подвижной состав железных дорог', score: '132–162', seats: '95' }
+        ]
+      },
+      {
+        id: 'bgtu-unit',
+        rank: 10,
+        short: 'БГТУ (УНИТ)',
+        name: 'Брянский государственный технический университет (Учебно-научный институт транспорта)',
+        city: 'Брянск',
+        regionGroup: 'europe',
+        badge: 'столица локомотивостроения',
+        founded: 1929,
+        avgScoreNum: 174,
+        scoreRange: '150 – 195',
+        budgetPlaces: '290 (УНИТ)',
+        tuition: 'от 146 850 ₽/год',
+        website: 'https://www.tu-bryansk.ru',
+        admissionsUrl: 'https://priem.tu-bryansk.ru',
+        address: '241035, Брянская область, г. Брянск, б-р 50 лет Октября, д. 7 (приёмная: ул. Харьковская, д. 10Б)',
+        phone: '+7 (4832) 58-82-64 / +7 (920) 604-88-04',
+        email: 'pk@tu-bryansk.ru',
+        hours: 'Пн–Пт 09:00–17:00',
+        whyBest: 'Исторический Бежицкий институт транспортного машиностроения, основанный в 1929 году. Ключевой конструкторский вуз России по проектированию магистральных тепловозов, маневровых локомотивов и пассажирских вагонов.',
+        whyApply: [
+          'Прямая связка с Брянским машиностроительным заводом (ТМХ) — студенты проектируют реальную тяговую технику и проходят практику в цехах.',
+          'Редкая специализация «Пассажирские вагоны» и «Локомотивы» на уровне глубокого машиностроительного инжиниринга.',
+          'Военный учебный центр, стипендиальные программы промышленных холдингов и невысокая стоимость жизни в Брянске.',
+          'Возможность поступать на инженерный бакалавриат и специалитет с физикой или информатикой на выбор.'
+        ],
+        egeMin: [
+          { subject: 'Русский язык', min: '36' },
+          { subject: 'Математика (профиль)', min: '27' },
+          { subject: 'Физика / ИКТ', min: '36 / 40' }
+        ],
+        programs: [
+          { code: '23.05.03', title: 'Подвижной состав ж/д (Локомотивы / Пассажирские вагоны)', score: '165–191', seats: '80' },
+          { code: '23.03.03', title: 'Эксплуатация транспортно-технологических машин', score: '155–182', seats: '45' },
+          { code: '15.03.01', title: 'Машиностроение', score: '150–178', seats: '60' },
+          { code: '09.03.01', title: 'Информатика и вычислительная техника', score: '180–208', seats: '50' }
+        ]
+      }
+    ];
+
+    // Свежие редакционные новости
+    const NEWS_ITEMS = [
+      {
+        id: 'n1',
+        tag: 'горячая тема',
+        hot: true,
+        date: '2026 • спецрепортаж',
+        title: 'ИрГУПС и Восточный полигон: почему абитуриенты всё чаще выбирают Иркутск',
+        summary: 'Расширение БАМа и Транссиба создало рекордный спрос на выпускников ИрГУПС. Целевые договоры РЖД гарантируют вторую стипендию и работу со старта.',
+        linkHash: '#vuz/irgups',
+        linkText: 'открыть досье иргупс'
+      },
+      {
+        id: 'n2',
+        tag: 'высокие скорости',
+        hot: false,
+        date: '2026 • технологии',
+        title: 'Академия ВСМ и ПИШ «ИСКРА»: где учат проектировать поезда будущего',
+        summary: 'РУТ (МИИТ) в Москве и ПГУПС в Санкт-Петербурге открыли инженерные лаборатории нового поколения под запуск высокоскоростных магистралей.',
+        linkHash: '#vuz/rut-miit',
+        linkText: 'читать про рут (миит)'
+      },
+      {
+        id: 'n3',
+        tag: 'правила приёма',
+        hot: false,
+        date: '2026 • гайд егэ',
+        title: 'Информатика вместо физики: как изменились пороги ЕГЭ в транспортных вузах',
+        summary: 'В 2026 году почти все вузы Росжелдора принимают информатику как альтернативу физике. Разбираем баллы и проверяем ваши шансы на бюджет.',
+        linkHash: '#scores',
+        linkText: 'проверить баллы егэ'
+      }
+    ];
+
+    // Состояние приложения
+    const state = {
+      favorites: JSON.parse(localStorage.getItem('svezh_favs') || '[]'),
+      filterRegion: 'all',
+      searchQuery: '',
+      sortBy: 'rank'
+    };
+
+    const appRoot = document.getElementById('appRoot');
+    const favCountEl = document.getElementById('favCount');
+
+    function updateFavBadge() {
+      favCountEl.textContent = state.favorites.length;
+    }
+
+    function toggleFavorite(id, e) {
+      if (e) e.stopPropagation();
+      const idx = state.favorites.indexOf(id);
+      if (idx === -1) {
+        state.favorites.push(id);
+      } else {
+        state.favorites.splice(idx, 1);
+      }
+      localStorage.setItem('svezh_favs', JSON.stringify(state.favorites));
+      updateFavBadge();
+      renderCurrentRoute();
+    }
+
+    function isFav(id) {
+      return state.favorites.includes(id);
+    }
+
+    // Подсветка активной ссылки в шапке
+    function setActiveNav(routeKey) {
+      document.querySelectorAll('.nav-link[data-route]').forEach(link => {
+        link.classList.toggle('active', link.dataset.route === routeKey);
+      });
+    }
+
+    // SVG-иллюстрации для круглых пузырей в Hero (100% надёжность, без битых картинок)
+    function renderHeroBubbles() {
+      return `
+        <div class="hero-bubble bubble-1" title="Высокоскоростной экспресс">
+          <svg viewBox="0 0 120 120" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#D8ECE5"/>
+                <stop offset="100%" stop-color="#F6F7F8"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="120" fill="url(#sky1)"/>
+            <path d="M0 90 L120 74 L120 120 L0 120 Z" fill="#1A5B47"/>
+            <path d="M0 86 L120 70" stroke="#F57E25" stroke-width="3"/>
+            <path d="M18 83 C32 58 66 56 105 56 L108 71 L15 83 Z" fill="#FFFFFF" stroke="#1A5B47" stroke-width="2.5"/>
+            <path d="M24 73 L46 61 L96 61 L98 67 L22 77 Z" fill="#1A5B47"/>
+            <line x1="12" y1="78" x2="108" y2="67" stroke="#F57E25" stroke-width="2.5"/>
+          </svg>
+        </div>
+        <div class="hero-bubble bubble-2" title="Восточный полигон и Байкал">
+          <svg viewBox="0 0 120 120" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <rect width="120" height="120" fill="#E4EFEA"/>
+            <circle cx="88" cy="30" r="14" fill="#F57E25" opacity="0.85"/>
+            <path d="M0 78 L34 45 L68 78 L92 52 L120 78 L120 120 L0 120 Z" fill="#1A5B47" opacity="0.28"/>
+            <rect x="0" y="84" width="120" height="36" fill="#1A5B47"/>
+            <path d="M10 84 Q35 66 60 84 Q85 66 110 84" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+            <line x1="0" y1="74" x2="120" y2="74" stroke="#1A5B47" stroke-width="3.5"/>
+            <rect x="26" y="64" width="52" height="10" rx="3" fill="#FFFFFF" stroke="#1A5B47" stroke-width="2"/>
+            <line x1="28" y1="69" x2="76" y2="69" stroke="#F57E25" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="hero-bubble bubble-3" title="Университетский кампус и магистраль">
+          <svg viewBox="0 0 120 120" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <rect width="120" height="120" fill="#EDF3F0"/>
+            <rect x="20" y="34" width="80" height="58" rx="4" fill="#FFFFFF" stroke="#1A5B47" stroke-width="2.5"/>
+            <polygon points="16,36 60,16 104,36" fill="#1A5B47"/>
+            <rect x="30" y="46" width="12" height="16" rx="2" fill="#E7F0ED" stroke="#1A5B47" stroke-width="1.5"/>
+            <rect x="54" y="46" width="12" height="16" rx="2" fill="#E7F0ED" stroke="#1A5B47" stroke-width="1.5"/>
+            <rect x="78" y="46" width="12" height="16" rx="2" fill="#E7F0ED" stroke="#1A5B47" stroke-width="1.5"/>
+            <rect x="51" y="70" width="18" height="22" rx="2" fill="#F57E25"/>
+            <rect x="0" y="92" width="120" height="28" fill="#1A5B47"/>
+            <path d="M18 112 L42 92 M102 112 L78 92" stroke="#FFFFFF" stroke-width="2.5"/>
+            <line x1="25" y1="104" x2="95" y2="104" stroke="#F57E25" stroke-width="2.5"/>
+          </svg>
+        </div>
+      `;
+    }
+
+    // Генерация карточки вуза
+    function renderVuzCard(vuz) {
+      const saved = isFav(vuz.id);
+      const isIrgups = vuz.id === 'irgups';
+      return `
+        <article class="vuz-card ${isIrgups ? 'featured-irgups' : ''}">
+          <div>
+            <div class="vuz-card-top">
+              <div class="vuz-rank-wrap">
+                <span class="vuz-rank">#${String(vuz.rank).padStart(2, '0')}</span>
+                <span class="vuz-city">${vuz.city.toLowerCase()}</span>
+                <span class="vuz-special-badge">${vuz.badge}</span>
+              </div>
+              <button class="fav-toggle ${saved ? 'saved' : ''}" onclick="toggleFavorite('${vuz.id}', event)" title="${saved ? 'Убрать из избранного' : 'Добавить в избранное'}">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="${saved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="vuz-title-block" style="margin-top: 14px;">
+              <h3 onclick="location.hash='#vuz/${vuz.id}'">${vuz.short}</h3>
+              <p class="vuz-full-name">${vuz.name}</p>
+            </div>
+
+            <div class="why-best-box" style="margin-top: 14px;">
+              <span class="why-best-label">почему он лучший:</span>
+              <p>${vuz.whyBest}</p>
+            </div>
+          </div>
+
+          <div>
+            <div class="vuz-stats" style="margin-bottom: 14px;">
+              <div class="stat-box">
+                <div class="stat-label">проходные баллы егэ</div>
+                <div class="stat-value">${vuz.scoreRange}</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-label">бюджетных мест</div>
+                <div class="stat-value">${vuz.budgetPlaces}</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-label">стоимость (год)</div>
+                <div class="stat-value">${vuz.tuition}</div>
+              </div>
+            </div>
+
+            <div class="vuz-mini-contacts" style="margin-bottom: 14px;">
+              <span>📞 ${vuz.phone.split('/')[0].trim()}</span>
+              <span>✉️ ${vuz.email.split('/')[0].trim()}</span>
+            </div>
+
+            <div class="vuz-card-actions">
+              <a href="#vuz/${vuz.id}" class="cta-pill ${isIrgups ? '' : 'emerald-pill'}">
+                подробнее и контакты <span class="dot"></span>
+              </a>
+              <a href="${vuz.website}" target="_blank" rel="noopener noreferrer" class="ext-link-btn">
+                сайт вуза ↗
+              </a>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    // Фильтрация и сортировка списка вузов
+    function getFilteredUniversities() {
+      let list = [...UNIVERSITIES];
+
+      if (state.filterRegion === 'favs') {
+        list = list.filter(v => state.favorites.includes(v.id));
+      } else if (state.filterRegion !== 'all') {
+        list = list.filter(v => v.regionGroup === state.filterRegion);
+      }
+
+      if (state.searchQuery.trim() !== '') {
+        const q = state.searchQuery.trim().toLowerCase();
+        list = list.filter(v =>
+          v.short.toLowerCase().includes(q) ||
+          v.name.toLowerCase().includes(q) ||
+          v.city.toLowerCase().includes(q) ||
+          v.whyBest.toLowerCase().includes(q)
+        );
+      }
+
+      if (state.sortBy === 'scoreAsc') {
+        list.sort((a, b) => a.avgScoreNum - b.avgScoreNum);
+      } else if (state.sortBy === 'scoreDesc') {
+        list.sort((a, b) => b.avgScoreNum - a.avgScoreNum);
+      } else {
+        list.sort((a, b) => a.rank - b.rank);
+      }
+
+      return list;
+    }
+
+    // ================= ГЛАВНАЯ СТРАНИЦА + ТОП 10 =================
+    function renderHomeView(scrollToTop10 = false) {
+      setActiveNav(scrollToTop10 ? 'top10' : 'home');
+      const filtered = getFilteredUniversities();
+
+      appRoot.innerHTML = `
+        <section class="hero-section">
+          <div class="hero-watermark">#ТОП10</div>
+          ${renderHeroBubbles()}
+          <div class="container hero-content">
+            <div class="hero-kicker">
+              <span class="hero-kicker-dot"></span>
+              свежий выпуск 2026 • приёмная кампания росжелдора
+            </div>
+            <h1 class="hero-title">
+              свежий рейтинг лучших
+              <span>железнодорожных вузов</span>
+            </h1>
+            <p class="hero-desc">
+              новостной гид для абитуриентов: актуальные баллы егэ, целевые места оао «ржд», контакты приёмных комиссий и подробный разбор 10 лучших транспортных университетов — включая иргупс.
+            </p>
+            <div class="hero-buttons">
+              <a href="#top10" class="cta-pill" onclick="document.getElementById('top10Section').scrollIntoView({behavior:'smooth'}); return false;">
+                перейти к топ-10 <span class="dot"></span>
+              </a>
+              <a href="#vuz/irgups" class="cta-pill emerald-pill">
+                ★ спецвыпуск: иргупс <span class="dot"></span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-block" style="padding-top: 8px;">
+          <div class="container">
+            <div class="section-head">
+              <div>
+                <h2 class="section-title">главные новости <span>выпуска</span></h2>
+                <p class="section-sub">нажмите на новость, чтобы перейти к детальному обзору</p>
+              </div>
+              <a href="#scores" class="ext-link-btn">калькулятор егэ →</a>
+            </div>
+
+            <div class="news-grid">
+              ${NEWS_ITEMS.map(item => `
+                <article class="news-card" onclick="location.hash='${item.linkHash}'">
+                  <div>
+                    <div class="news-meta" style="margin-bottom: 12px;">
+                      <span class="news-tag ${item.hot ? 'hot' : ''}">${item.tag}</span>
+                      <span>${item.date}</span>
+                    </div>
+                    <h3>${item.title}</h3>
+                    <p style="margin-top: 10px;">${item.summary}</p>
+                  </div>
+                  <span class="news-link">${item.linkText} →</span>
+                </article>
+              `).join('')}
+            </div>
+
+            <div id="top10Section" style="scroll-margin-top: 90px;">
+              <div class="section-head">
+                <div>
+                  <h2 class="section-title">топ-10 вузов <span>железнодорожной отрасли</span></h2>
+                  <p class="section-sub">нажмите «подробнее и контакты» у любого вуза, чтобы открыть полную статью с баллами и программами</p>
+                </div>
+              </div>
+
+              <div class="filter-panel">
+                <div class="filter-pills">
+                  <button class="filter-btn ${state.filterRegion === 'all' ? 'active' : ''}" onclick="setFilter('all')">все 10 вузов</button>
+                  <button class="filter-btn ${state.filterRegion === 'siberia' ? 'active' : ''}" onclick="setFilter('siberia')">сибирь (иргупс, сгупс, омгупс)</button>
+                  <button class="filter-btn ${state.filterRegion === 'capitals' ? 'active' : ''}" onclick="setFilter('capitals')">москва и спб</button>
+                  <button class="filter-btn ${state.filterRegion === 'east' ? 'active' : ''}" onclick="setFilter('east')">дальний восток</button>
+                  <button class="filter-btn ${state.filterRegion === 'europe' ? 'active' : ''}" onclick="setFilter('europe')">урал, юг, поволжье, центр</button>
+                  <button class="filter-btn ${state.filterRegion === 'favs' ? 'active' : ''}" onclick="setFilter('favs')">избранное (${state.favorites.length})</button>
+                </div>
+
+                <div class="filter-controls">
+                  <input type="text" class="search-input" id="searchInput" placeholder="поиск: иргупс, иркутск..." value="${state.searchQuery}" oninput="setSearch(this.value)" />
+                  <select class="sort-select" onchange="setSort(this.value)">
+                    <option value="rank" ${state.sortBy === 'rank' ? 'selected' : ''}>по рейтингу редакции</option>
+                    <option value="scoreAsc" ${state.sortBy === 'scoreAsc' ? 'selected' : ''}>сначала ниже проходной балл</option>
+                    <option value="scoreDesc" ${state.sortBy === 'scoreDesc' ? 'selected' : ''}>сначала выше проходной балл</option>
+                  </select>
+                </div>
+              </div>
+
+              ${filtered.length === 0 ? `
+                <div class="detail-card" style="text-align: center; padding: 48px 24px;">
+                  <h3 style="margin-bottom: 10px;">по вашему фильтру вузы не найдены</h3>
+                  <p style="color: var(--muted); margin-bottom: 18px;">попробуйте сбросить поиск или показать все 10 университетов.</p>
+                  <button class="cta-pill emerald-pill" onclick="resetFilters()">показать все вузы <span class="dot"></span></button>
+                </div>
+              ` : `
+                <div class="vuz-grid">
+                  ${filtered.map(renderVuzCard).join('')}
+                </div>
+              `}
+            </div>
+          </div>
+        </section>
+      `;
+
+      if (scrollToTop10) {
+        setTimeout(() => {
+          const el = document.getElementById('top10Section');
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }, 60);
+      }
+    }
+
+    // ================= ДЕТАЛЬНАЯ СТРАНИЦА ВУЗА =================
+    function renderDetailView(vuzId) {
+      const idx = UNIVERSITIES.findIndex(v => v.id === vuzId);
+      if (idx === -1) {
+        render404View();
+        return;
+      }
+
+      const vuz = UNIVERSITIES[idx];
+      const prevVuz = UNIVERSITIES[(idx - 1 + UNIVERSITIES.length) % UNIVERSITIES.length];
+      const nextVuz = UNIVERSITIES[(idx + 1) % UNIVERSITIES.length];
+      const saved = isFav(vuz.id);
+
+      setActiveNav(vuz.id === 'irgups' ? 'irgups' : 'top10');
+
+      appRoot.innerHTML = `
+        <section class="detail-wrapper">
+          <div class="container">
+            <div class="breadcrumbs">
+              <a href="#home">главная</a> /
+              <a href="#top10">топ-10 вузов</a> /
+              <span>${vuz.short.toLowerCase()}</span>
+            </div>
+
+            <div class="detail-hero-card" data-short="${vuz.short}">
+              <div class="detail-header-row">
+                <div>
+                  <div class="vuz-rank-wrap">
+                    <span class="vuz-rank" style="${vuz.id === 'irgups' ? 'background: var(--orange);' : ''}">место #${vuz.rank} в топ-10</span>
+                    <span class="vuz-city">${vuz.city.toLowerCase()}</span>
+                    <span class="vuz-city">основан в ${vuz.founded} г.</span>
+                    <span class="vuz-special-badge">${vuz.badge}</span>
+                  </div>
+                  <h1 class="detail-title">${vuz.name}</h1>
+                  <p class="detail-subtitle">${vuz.whyBest}</p>
+                </div>
+
+                <button class="fav-toggle ${saved ? 'saved' : ''}" style="width:46px; height:46px;" onclick="toggleFavorite('${vuz.id}', event)" title="В избранное">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="${saved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.2">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="detail-cta-row">
+                <a href="${vuz.website}" target="_blank" rel="noopener noreferrer" class="cta-pill">
+                  перейти на официальный сайт вуза ↗ <span class="dot"></span>
+                </a>
+                <a href="${vuz.admissionsUrl}" target="_blank" rel="noopener noreferrer" class="cta-pill emerald-pill">
+                  страница абитуриента ↗ <span class="dot"></span>
+                </a>
+                <a href="#top10" class="pager-btn">← ко всем 10 вузам</a>
+              </div>
+            </div>
+
+            <div class="detail-grid">
+              <div>
+                <div class="detail-card">
+                  <h2>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+                    почему стоит поступать в ${vuz.short.toLowerCase()}
+                  </h2>
+                  <ul class="reason-list">
+                    ${vuz.whyApply.map((reason, i) => `
+                      <li>
+                        <span class="reason-bullet">${i + 1}</span>
+                        <span>${reason}</span>
+                      </li>
+                    `).join('')}
+                  </ul>
+                </div>
+
+                <div class="detail-card">
+                  <h2>
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                    какие баллы егэ нужны для поступления
+                  </h2>
+
+                  <div class="score-grid">
+                    <div class="score-pill-card">
+                      <span class="stat-label">ориентир проходных баллов (3 егэ)</span>
+                      <strong>${vuz.scoreRange}</strong>
+                    </div>
+                    <div class="score-pill-card">
+                      <span class="stat-label">бюджетных мест / контракт</span>
+                      <strong>${vuz.budgetPlaces} • ${vuz.tuition}</strong>
+                    </div>
+                  </div>
+
+                  <p style="font-size: 13px; font-weight: 700; color: var(--muted); text-transform: lowercase; margin-bottom: 10px;">
+                    минимальные пороги егэ по предметам:
+                  </p>
+                  <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px;">
+                    ${vuz.egeMin.map(item => `
+                      <span style="background: var(--emerald-soft); color: var(--emerald); padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700;">
+                        ${item.subject}: от ${item.min}
+                      </span>
+                    `).join('')}
+                  </div>
+
+                  <p style="font-size: 13px; font-weight: 700; color: var(--muted); text-transform: lowercase; margin-bottom: 8px;">
+                    популярные направления и бюджетные места:
+                  </p>
+                  <div style="overflow-x: auto;">
+                    <table class="programs-table">
+                      <thead>
+                        <tr>
+                          <th>код</th>
+                          <th>направление подготовки</th>
+                          <th>проходной балл</th>
+                          <th>бюджет</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        ${vuz.programs.map(p => `
+                          <tr>
+                            <td style="font-weight: 700; color: var(--emerald);">${p.code}</td>
+                            <td style="font-weight: 600;">${p.title}</td>
+                            <td><strong>${p.score}</strong></td>
+                            <td>${p.seats}</td>
+                          </tr>
+                        `).join('')}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+
+              <aside>
+                <div class="contact-sidebar-card">
+                  <h2>контакты приёмной комиссии</h2>
+
+                  <div class="contact-item">
+                    <span class="contact-label">официальный сайт</span>
+                    <div class="contact-val">
+                      <a href="${vuz.website}" target="_blank" rel="noopener noreferrer">${vuz.website.replace('https://', '')} ↗</a>
+                    </div>
+                  </div>
+
+                  <div class="contact-item">
+                    <span class="contact-label">телефон приёмной комиссии</span>
+                    <div class="contact-val">${vuz.phone}</div>
+                  </div>
+
+                  <div class="contact-item">
+                    <span class="contact-label">электронная почта</span>
+                    <div class="contact-val">${vuz.email}</div>
+                  </div>
+
+                  <div class="contact-item">
+                    <span class="contact-label">адрес главного корпуса / приёмной</span>
+                    <div class="contact-val" style="font-size: 14px; font-weight: 600;">${vuz.address}</div>
+                  </div>
+
+                  <div class="contact-item">
+                    <span class="contact-label">график работы</span>
+                    <div class="contact-val" style="font-size: 14px;">${vuz.hours}</div>
+                  </div>
+
+                  <a href="${vuz.admissionsUrl}" target="_blank" rel="noopener noreferrer" class="cta-pill white-pill" style="width: 100%; justify-content: center; margin-top: 8px;">
+                    подать документы на сайте вуза <span class="dot"></span>
+                  </a>
+                </div>
+              </aside>
+            </div>
+
+            <div class="detail-pager">
+              <a href="#vuz/${prevVuz.id}" class="pager-btn">← #${prevVuz.rank} ${prevVuz.short}</a>
+              <a href="#top10" class="pager-btn">вернуться к рейтингу топ-10</a>
+              <a href="#vuz/${nextVuz.id}" class="pager-btn">#${nextVuz.rank} ${nextVuz.short} →</a>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // ================= СТРАНИЦА КАЛЬКУЛЯТОРА И БАЛЛОВ ЕГЭ =================
+    function renderScoresView() {
+      setActiveNav('scores');
+      appRoot.innerHTML = `
+        <section class="detail-wrapper">
+          <div class="container">
+            <div class="breadcrumbs">
+              <a href="#home">главная</a> / <span>баллы егэ и калькулятор</span>
+            </div>
+
+            <div class="section-head">
+              <div>
+                <h1 class="section-title">калькулятор шансов <span>по баллам егэ</span></h1>
+                <p class="section-sub">введите свои баллы по трём предметам — таблица мгновенно оценит вероятность поступления на бюджет в каждый из 10 вузов</p>
+              </div>
+            </div>
+
+            <div class="calc-box">
+              <h3 style="font-size: 18px; font-weight: 800; text-transform: lowercase; color: var(--emerald);">
+                введите ваши результаты егэ (или ожидаемые баллы):
+              </h3>
+              <div class="calc-row">
+                <div class="calc-field">
+                  <label for="egeRus">русский язык (мин. 36)</label>
+                  <input type="number" id="egeRus" value="62" min="0" max="100" oninput="recalcEge()" />
+                </div>
+                <div class="calc-field">
+                  <label for="egeMath">математика профиль (мин. 27)</label>
+                  <input type="number" id="egeMath" value="58" min="0" max="100" oninput="recalcEge()" />
+                </div>
+                <div class="calc-field">
+                  <label for="egeSpec">физика / икт / химия (мин. 36)</label>
+                  <input type="number" id="egeSpec" value="60" min="0" max="100" oninput="recalcEge()" />
+                </div>
+                <div class="calc-total-display">
+                  <span>ваша сумма баллов:</span>
+                  <strong id="egeTotalVal">180 баллов</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table class="comparison-table">
+                <thead>
+                  <tr>
+                    <th>место</th>
+                    <th>вуз и город</th>
+                    <th>проходной диапазон на бюджет</th>
+                    <th>бюджетных мест</th>
+                    <th>ваш прогноз</th>
+                    <th>переход</th>
+                  </tr>
+                </thead>
+                <tbody id="egeTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      `;
+      recalcEge();
+    }
+
+    function recalcEge() {
+      const r = Number(document.getElementById('egeRus')?.value || 0);
+      const m = Number(document.getElementById('egeMath')?.value || 0);
+      const s = Number(document.getElementById('egeSpec')?.value || 0);
+      const total = r + m + s;
+
+      const totalEl = document.getElementById('egeTotalVal');
+      const tbody = document.getElementById('egeTableBody');
+      if (!totalEl || !tbody) return;
+
+      totalEl.textContent = `${total} баллов`;
+
+      const thresholdOk = r >= 36 && m >= 27 && s >= 36;
+
+      tbody.innerHTML = UNIVERSITIES.map(v => {
+        let chanceHtml = '';
+        if (!thresholdOk) {
+          chanceHtml = `<span class="chance-pill chance-low">ниже минимального порога</span>`;
+        } else if (total >= v.avgScoreNum + 8) {
+          chanceHtml = `<span class="chance-pill chance-high">высокие шансы на бюджет</span>`;
+        } else if (total >= v.avgScoreNum - 18) {
+          chanceHtml = `<span class="chance-pill chance-mid">проходите / целевая квота ржд</span>`;
+        } else {
+          chanceHtml = `<span class="chance-pill chance-low">рекомендуется целевое или контракт</span>`;
+        }
+
+        return `
+          <tr>
+            <td><strong>#${v.rank}</strong></td>
+            <td>
+              <a href="#vuz/${v.id}" style="font-weight: 800; color: var(--emerald);">${v.short}</a>
+              <div style="font-size: 12px; color: var(--muted);">${v.city}</div>
+            </td>
+            <td><strong>${v.scoreRange}</strong></td>
+            <td>${v.budgetPlaces}</td>
+            <td>${chanceHtml}</td>
+            <td>
+              <a href="#vuz/${v.id}" class="ext-link-btn">подробнее →</a>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // ================= СПРАВОЧНИК КОНТАКТОВ ВСЕХ 10 ВУЗОВ =================
+    function renderContactsView() {
+      setActiveNav('contacts');
+      appRoot.innerHTML = `
+        <section class="detail-wrapper">
+          <div class="container">
+            <div class="breadcrumbs">
+              <a href="#home">главная</a> / <span>единый справочник контактов</span>
+            </div>
+
+            <div class="section-head">
+              <div>
+                <h1 class="section-title">контакты приёмных комиссий <span>всех 10 вузов</span></h1>
+                <p class="section-sub">актуальные адреса, телефоны, e-mail и официальные ссылки для подачи документов</p>
+              </div>
+            </div>
+
+            <div class="contacts-dir-grid">
+              ${UNIVERSITIES.map(v => `
+                <article class="dir-card" style="${v.id === 'irgups' ? 'border: 2px solid var(--emerald);' : ''}">
+                  <div style="display:flex; align-items:center; justify-content:space-between; gap:10px;">
+                    <span class="vuz-rank" style="${v.id === 'irgups' ? 'background:var(--orange);' : ''}">#${v.rank} • ${v.city.toLowerCase()}</span>
+                    <a href="${v.website}" target="_blank" rel="noopener noreferrer" class="ext-link-btn">${v.website.replace('https://','')} ↗</a>
+                  </div>
+                  <h3 style="font-size: 18px; font-weight: 800;">
+                    <a href="#vuz/${v.id}">${v.short} — ${v.name}</a>
+                  </h3>
+                  <div style="font-size: 13.5px; color: var(--ink); line-height: 1.65;">
+                    <div><strong>Адрес:</strong> ${v.address}</div>
+                    <div><strong>Телефон:</strong> ${v.phone}</div>
+                    <div><strong>E-mail:</strong> ${v.email}</div>
+                    <div><strong>График:</strong> ${v.hours}</div>
+                  </div>
+                  <div style="margin-top: 6px;">
+                    <a href="#vuz/${v.id}" class="news-link">открыть страницу вуза и баллы егэ →</a>
+                  </div>
+                </article>
+              `).join('')}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // ================= СТРАНИЦА 404 (В СТИЛЕ РЕФЕРЕНСА) =================
+    function render404View() {
+      setActiveNav('');
+      appRoot.innerHTML = `
+        <section class="error-404-section">
+          <div class="hero-watermark">#404</div>
+          ${renderHeroBubbles()}
+          <div class="container hero-content">
+            <h1 class="hero-title">
+              кажется, такой страницы
+              <span>не существует</span>
+            </h1>
+            <p class="hero-desc">
+              приносим извинения за временные неудобства. пожалуйста, проверьте правильность адреса или воспользуйтесь навигацией по сайту «свежnewжелезнодорожный».
+            </p>
+            <div class="hero-buttons">
+              <a href="#home" class="cta-pill">
+                на главную к топ-10 <span class="dot"></span>
+              </a>
+              <a href="#vuz/irgups" class="cta-pill emerald-pill">
+                перейти к иргупс <span class="dot"></span>
+              </a>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // ================= УПРАВЛЕНИЕ ФИЛЬТРАМИ И РОУТИНГОМ =================
+    window.setFilter = function(region) {
+      state.filterRegion = region;
+      renderHomeView(false);
+    };
+
+    window.setSearch = function(val) {
+      state.searchQuery = val;
+      renderHomeView(false);
+      const input = document.getElementById('searchInput');
+      if (input) {
+        input.focus();
+        input.setSelectionRange(val.length, val.length);
+      }
+    };
+
+    window.setSort = function(val) {
+      state.sortBy = val;
+      renderHomeView(false);
+    };
+
+    window.resetFilters = function() {
+      state.filterRegion = 'all';
+      state.searchQuery = '';
+      state.sortBy = 'rank';
+      renderHomeView(false);
+    };
+
+    function renderCurrentRoute() {
+      const hash = location.hash || '#home';
+      document.getElementById('mobileDrawer').classList.remove('open');
+
+      if (hash === '#home' || hash === '') {
+        renderHomeView(false);
+      } else if (hash === '#top10') {
+        renderHomeView(true);
+      } else if (hash.startsWith('#vuz/')) {
+        const id = hash.replace('#vuz/', '').trim();
+        renderDetailView(id);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else if (hash === '#scores') {
+        renderScoresView();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else if (hash === '#contacts') {
+        renderContactsView();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else if (hash === '#404') {
+        render404View();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        render404View();
+      }
+    }
+
+    // ================= МОДАЛЬНОЕ ОКНО ПОДБОРА И МОБИЛЬНОЕ МЕНЮ =================
+    const advisorModal = document.getElementById('advisorModal');
+    const openAdvisor = () => advisorModal.classList.add('open');
+    const closeAdvisor = () => advisorModal.classList.remove('open');
+
+    document.getElementById('openAdvisorBtn').addEventListener('click', openAdvisor);
+    document.getElementById('mobileAdvisorBtn').addEventListener('click', openAdvisor);
+    document.getElementById('closeAdvisorBtn').addEventListener('click', closeAdvisor);
+    advisorModal.addEventListener('click', (e) => {
+      if (e.target === advisorModal) closeAdvisor();
+    });
+
+    document.getElementById('runAdvisorBtn').addEventListener('click', () => {
+      const score = Number(document.getElementById('advScore').value || 170);
+      const region = document.getElementById('advRegion').value;
+      const resultBox = document.getElementById('advisorResult');
+
+      let candidates = UNIVERSITIES.filter(v => region === 'all' || v.regionGroup === region);
+      // Сортируем по близости к баллу пользователя (с приоритетом прохождения)
+      candidates.sort((a, b) => {
+        const diffA = score >= a.avgScoreNum - 15 ? Math.abs(score - a.avgScoreNum) : 999;
+        const diffB = score >= b.avgScoreNum - 15 ? Math.abs(score - b.avgScoreNum) : 999;
+        return diffA - diffB;
+      });
+
+      const best = candidates[0] || UNIVERSITIES[2]; // fallback ИрГУПС
+      resultBox.style.display = 'block';
+      resultBox.innerHTML = `
+        <div style="font-size: 12px; font-weight: 800; color: var(--emerald); text-transform: lowercase; margin-bottom: 4px;">
+          рекомендация редакции:
+        </div>
+        <div style="font-size: 17px; font-weight: 800; margin-bottom: 6px;">
+          #${best.rank} ${best.short} (${best.city})
+        </div>
+        <p style="font-size: 13px; color: var(--ink); margin-bottom: 12px;">
+          ${best.whyBest} Средний ориентир баллов: <strong>${best.scoreRange}</strong>.
+        </p>
+        <a href="#vuz/${best.id}" onclick="document.getElementById('advisorModal').classList.remove('open')" class="cta-pill" style="padding: 9px 16px; font-size: 12.5px;">
+          открыть страницу вуза <span class="dot"></span>
+        </a>
+      `;
+    });
+
+    // Кнопка сердечка в шапке фильтрует избранное
+    document.getElementById('favBtn').addEventListener('click', () => {
+      state.filterRegion = state.filterRegion === 'favs' ? 'all' : 'favs';
+      if (location.hash !== '#home' && location.hash !== '#top10') {
+        location.hash = '#top10';
+      } else {
+        renderHomeView(true);
+      }
+    });
+
+    // Бургер-меню
+    document.getElementById('burgerBtn').addEventListener('click', () => {
+      document.getElementById('mobileDrawer').classList.toggle('open');
+    });
+
+    window.addEventListener('hashchange', renderCurrentRoute);
+
+    // Инициализация
+    updateFavBadge();
+    renderCurrentRoute();
+  </script>
+</body>
+</html>
